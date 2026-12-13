@@ -70,5 +70,5 @@ Durante o desenvolvimento, foram feitas solicitações adicionais para aprimorar
 ## 4. Utilizei somente o ChatGPT com Canvas para gerar e aprimorar a dashboard.
 
 ## 5. Dashboard publicada
+[https://heyanaclarahere-art.github.io/dashboard_porsche_vendas/]
 
-[INSIRA AQUI O LINK DO GITHUB PAGES]
